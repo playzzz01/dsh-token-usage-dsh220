@@ -1,0 +1,1 @@
+{"version":3,"file":"presence.d.ts","sourceRoot":"","sources":["../../../src/client/presence.ts"],"names":[],"mappings":"AAAA;;;;;GAKG;AAIH,oCAAoC;AACpC,MAAM,WAAW,QAAQ;IACvB,yEAAyE;IACzE,OAAO,EAAE,OAAO,CAAA;IAChB,0CAA0C;IAC1C,OAAO,EAAE,OAAO,CAAA;CACjB;AAED;;;;;GAKG;AACH,wBAAgB,WAAW,CAAC,OAAO,EAAE,OAAO,EAAE,MAAM,SAAM,GAAG,QAAQ,CAoBpE"}
